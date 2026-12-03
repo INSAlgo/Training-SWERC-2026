@@ -1,0 +1,42 @@
+# Notebook things to add
+
+- base code (inputs)
+- itertools
+    - product
+    - permutation
+    - combination
+    - combination_with_replacement
+- maths
+- collections
+    - deque
+    - Counter
+    - defaultdict
+- bisect
+- string 
+    - pattern matching (rabin karp)
+    - max boundaries (knuth morris )
+- sequence
+    - longest common subsequence
+    - longest increasing subsequence
+- array
+    - sum over range
+    - duplicates in a range
+    - maximum subarray sum
+    - segment tree
+- algo
+    - graph
+        - topo sort
+        - dfs
+        - bfs
+        - connected components
+        - biconnected components
+        - shortest path
+            - dijkstra
+            - bellman ford
+            - floyd-warshall
+    - minimum spanning tree (kruskal)
+    - maximum flow
+        - ford fulkerson
+        - edmonds karp
+        - dinic
+    - maximum bipartite matching (Kuhn-Munkres)

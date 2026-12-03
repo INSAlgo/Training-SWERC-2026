@@ -1,13 +1,13 @@
-"""Problem H — Have You Been To Baden-Württemberg?
+s = input()
 
-Each sticker spells NWERC. Every letter appears once, so a visible
-character at position i comes from a sticker that starts at i - offset.
-The answer is the number of distinct start positions.
-"""
+a = "NWERC"
+char_pos = {char:index for index, char in enumerate(a)}
 
-STICKER = "NWERC"
-OFFSET = {char: index for index, char in enumerate(STICKER)}
+res = 1
+offset = 0
+for index, char in enumerate(s):
+    if index-offset != char_pos[char]:
+        res += 1
+        offset = index - char_pos[char]
 
-s = input().strip()
-starts = {i - OFFSET[char] for i, char in enumerate(s)}
-print(len(starts))
+print(res)
